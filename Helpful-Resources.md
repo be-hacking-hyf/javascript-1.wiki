@@ -1,3 +1,4 @@
+# Resources
 
 ## _JavaScript_:
 
@@ -19,18 +20,20 @@ Great online Tutorials:
 
 
 General JS References 
-* [Javascript.info](https://javascript.info). General Reference & tutorial for JavaScript, DOM
-* [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference) - your go-to reference for language features
+* [MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics) - your go-to for everything JS
+* [Javascript.info](https://javascript.info) - the best place to go if you still have questions after MDN
 * [HYF JS fundamentals](https://github.com/HackYourFutureBelgium/fundamentals/blob/master/fundamentals/README.md), and [a quiz](https://github.com/HackYourFutureBelgium/fundamentals/blob/master/fundamentals/exercises.md) to see how you're doing
 * [Beau Teaches JS](https://www.youtube.com/watch?v=le-URjBhevE&list=PLWKjhJtqVAbk2qRZtWSzCIN38JC_NdhW5) - youtube series
 * [air bnb style guide](https://github.com/airbnb/javascript)
+* Linting: [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint), [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode), [setting them up](https://www.youtube.com/watch?v=YIvjKId9m2c)
 
 ### Git & GitHub
 * [HYF git lectures](https://github.com/HackYourFuture/Git)
 * [learn git branching](https://learngitbranching.js.org)
-* [hyf lectures](https://github.com/HackYourFutureBelgium/Git)  
-* [git & github](https://github.com/colevandersWands/git-and-hub) - instructions for portfolio
-* [pull request exercise](https://github.com/colevandersWands/pull-requesting)
+* [precourse page](https://github.com/HackYourFutureBelgium/precourse/blob/master/6-GitHub.md)
+* [step-by-step exercises](https://github.com/HackYourFutureBelgium/git-github-practice/wiki)
+
+
 
 ---
 
