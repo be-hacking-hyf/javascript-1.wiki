@@ -27,23 +27,14 @@ __Week 1__
 * Using online code study & visualization tools 
 * Stepping through code
 * connecting JS to HTML
-* Pull Requests
-* planning & structuring projects 1
+* separation of concerns
 * inspecting & debugging 
-
-
-__Week 2__
 * reference types (arrays & objects)
 * more about functions
-* planning & structuring projects 2
 * inspecting & debugging 
-
-
-__Week 3__
 * deeper into operators and primitive types
 * test cases
-* planning & structuring projects 3
-* event listeners
+* event listeners 101
 * inspecting & debugging 
 
 
@@ -63,9 +54,6 @@ __Week 3__
   * [PythonTutor](http://www.pythontutor.com/javascript.html#mode=edit) - learn how JS carries out your instructions behind the scenes
   * [Parsonizer](https://janke-learning.github.io/parsonizer) - turn any snippet into a study exercise
   * [chrome inspector](https://javascript.info/debugging-chrome) - paste and run JS snippets from any browser tab
-  * [linter](https://janke-learning.github.io/linter) - get helpful tips about bad habits or potential errors
-  * [spot](https://janke-learning.github.io/spot) & [shuffle](https://janke-learning.github.io/shuffle) - quiz yourself on JS key words and syntax
-  * [flow vizualization](https://janke-learning.github.io/flowviz) - automatically visualize program logic with flow charts
 4. Practice whatever keeps you motivated. If you find one tutorial too easy, hard, or boring, move on!  What's important is that you can predict how JS will execute simple programs, not which tutorials you complete.
 
 [TOP](#index)
