@@ -78,7 +78,7 @@ __Why do you need these?__
 
 __Module Exercises__
 1. Fork and Clone this repository
-1. Open it in VSC
+1. Open ```javascript-1/module-exercises``` in VSC
 1. Open ```javascript-1/module-exercises/index.html``` in your browser
 1. First exploration:
     * take a minute to click around a little, where do the links go?
