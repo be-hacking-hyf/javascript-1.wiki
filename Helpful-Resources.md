@@ -40,7 +40,7 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 
 
 ### JS study tools
-* [devtools](https://developer.mozilla.org/en-US/docs/Tools)
+* devtools: [firefox](https://developer.mozilla.org/en-US/docs/Tools), [chrome](https://developers.google.com/web/tools/chrome-devtools/)
 * [JS Tutor](http://www.pythontutor.com/live.html#mode=edit)
 * [parsonizer](https://janke-learning.org/parsonizer/)
 
