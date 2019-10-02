@@ -25,17 +25,15 @@ __Week 1__
 * Fundamental JS syntax & language features
 * js script life cycle
 * Using online code study & visualization tools 
-* Stepping through code
+* Stepping through code 
+* functions & test cases
+* inspecting & debugging 
+* reference vs. value
+* operators and primitive types
 * connecting JS to HTML
 * separation of concerns
-* inspecting & debugging 
-* reference types (arrays & objects)
-* more about functions
-* inspecting & debugging 
-* deeper into operators and primitive types
-* test cases
 * event listeners 101
-* inspecting & debugging 
+
 
 
 
@@ -53,7 +51,7 @@ __Week 1__
 2. Familiarize yourself with these JS study tools: 
   * [PythonTutor](http://www.pythontutor.com/javascript.html#mode=edit) - learn how JS carries out your instructions behind the scenes
   * [Parsonizer](https://janke-learning.github.io/parsonizer) - turn any snippet into a study exercise
-  * [chrome inspector](https://javascript.info/debugging-chrome) - paste and run JS snippets from any browser tab
+  * [firefox devtools](https://developer.mozilla.org/en-US/docs/Tools) - paste and run JS snippets from any browser tab
 4. Practice whatever keeps you motivated. If you find one tutorial too easy, hard, or boring, move on!  What's important is that you can predict how JS will execute simple programs, not which tutorials you complete.
 
 [TOP](#index)
