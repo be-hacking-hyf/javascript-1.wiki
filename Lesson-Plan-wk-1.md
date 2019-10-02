@@ -1,50 +1,109 @@
 
-In class we'll go over the first tastes of JS, but the main point of class will be making sure you know how to complete and submit your homework assignments.  We'll start each assignment together to get you started for the week
 
-### Using GitHub
-* create github accounts (if you haven't) - USE YOUR REAL NAME
-* what is github, what's it for?
-* [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-* [pull requesting](https://github.com/janke-learning/pull-requesting) - practicing this with groups of 3 others.  This is the work flow will use to check your homework.
-
-### homework setup
-* go over the [class-5 wiki](https://github.com/HackYourFutureBEHomework/class-5/wiki/module-2---JS-1) and how turning in homework will work
-* fork the [project](https://github.com/be-hacking-hyf/javascript-1-cross-module) & [homework](https://github.com/be-hacking-hyf/javascript-1-homework) repos and go over how they will be used
-* practice turning in homework by forking [this repo](https://github.com/be-hacking-hyf/first-github-homework) and completing the instructions
-      * [no issues? no issue!](https://softwareengineering.stackexchange.com/questions/179468/forking-a-repo-on-github-but-allowing-new-issues-on-the-fork)
-      * [markdown cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
-* add your row in the class wiki homework tables
+In class you'll get a first taste of JS, but the main objectives will be understanding why JavaScript is important and learning how to start the homeworks.
 
 
+### Agenda:
+- [Review Time](#review-time)
+- [GitHub Practice](#github-practice)
+- [Why JavaScript?](#why-javascript-)
+- [Linting & Styling](#linting-and-styling)
+- [Developer Tools](#developer-tools)
+- [Homework Launch](#Homework-launch)
 
-### JS
-* [what is it, what's it for](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
-* stepping through & predicting execution: 
-    * [python tutor](http://www.pythontutor.com/javascript.html#)
-    * [js notional machine](https://github.com/janke-learning/js-notional-machine)
-* [chrome inspector](https://javascript.info/debugging-chrome)
-* using [MDN](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)
-* [parsons problems](https://janke-learning.org/parsonizer/)
-* language pieces:
-    * (have your inspector open to run the examples!)
-    * [JS fundamentals](https://github.com/HackYourFuture-CPH/JavaScript/tree/master/fundamentals)
-    * [group quiz in class](https://github.com/HackYourFuture-CPH/JavaScript/blob/master/fundamentals/exercises.md)
-* kick-off homework 
-    * [errors](https://github.com/be-hacking-hyf/javascript-1-homework/blob/master/week-1/jl-errors-formatting.md)
-    * [variables](https://github.com/be-hacking-hyf/javascript-1-homework/blob/master/week-1/jl-variables-swaps.md) 
-    * [FCC basic JS](https://github.com/be-hacking-hyf/javascript-1-homework/blob/master/week-1/fcc-basic-js-pt-1.md)
-    * [functions](https://github.com/be-hacking-hyf/javascript-1-homework/blob/master/week-1/jl-functions.md)
+---
 
-### projects launch off
-* set your project forks live on GitHub Pages
-* clone your forked repos using [github desktop](https://desktop.github.com) or [console](https://www.wikihow.com/Clone-a-Repository-on-Github)
-* [using JS in HTML](https://javascript.info/hello-world)
-* [using the chrome inspector](https://javascript.info/debugging-chrome)
-* discuss [user stories](http://www.agilemodeling.com/artifacts/userStory.htm) & incremental development
-* complete together the ```index.html``` for [this week's project](https://github.com/be-hacking-hyf/javascript-1-cross-module/tree/master/week-1)
+## Review Time
+
+Be ready with your questions from last weeks' homework!
+
+(your new coaches won't know specifically what you worked on, but can certainly answer your questions if you give them some context)
+
+[TOP](#agenda)
+
+---
+
+## GitHub Practice
+
+* Do some [Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting)
+* And some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
+* Then try [Collaborating with Branches](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-with-Branches-(basic,-GitHub))
 
 
-### sendoff
-* introduce [LearnGitBranching](https://learngitbranching.js.org)
-* questions?
+[TOP](#agenda)
+
+---
+
+## Why JavaScript?
+
+
+__What's JavaScript, why do you need it?__
+* [js.info explains](https://javascript.info/intro)
+* [or do you?](https://www.wired.com/2015/11/i-turned-off-javascript-for-a-whole-week-and-it-was-glorious/)
+
+[TOP](#agenda)
+
+---
+
+## Linting and Styling
+
+
+__Why is code styling so important?__
+* [code formatting](https://github.com/HackYourFutureBelgium/fundamentals/blob/master/fundamentals/code_formatting.md)
+* [naming conventions](https://github.com/HackYourFuture/fundamentals/blob/master/fundamentals/naming_conventions.md)
+* [air bnb style guide](https://github.com/airbnb/javascript)
+
+__Let's all install__:
+* [eslint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) & [prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode): [setting them up](https://www.youtube.com/watch?v=YIvjKId9m2c)
+* [LiveServer](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) (this one is just plain convenient)
+
+[TOP](#agenda)
+
+---
+
+
+## Developer Tools
+
+__Why do you need these?__
+* [javascript.info/devtools](https://javascript.info/devtools) -> [bug.html](https://javascript.info/article/devtools/bug.html)
+
+
+[TOP](#agenda)
+
+---
+
+
+## Homework Launch
+
+
+__Module Exercises__
+1. Fork and Clone this repository
+1. Open it in VSC
+1. Open ```javascript-1/module-exercises/index.html``` in your browser
+1. First exploration:
+    * take a minute to click around a little, where do the links go?
+    * open the dev tools, can you figure out what the different colors mean?
+    * what happens if you change something in ```index.html```?
+    * what happens if you change something in a ```.js``` files?
+1. Solve the first ```variables.js``` exercise together
+    1. open ```index.html``` in VSC and comment out all of the scripts except ```variables.js```
+    1. refresh the ```index.html``` in your browser
+    1. click on the link "__example_twoVariableSwap: JS Tutor__" and step through this code with your neighbors
+    1. when you think you've understood, click on "__threeVariableSwap1: JS Tutor__" and try solving the challenge in _JS Tutor_!
+    1. after you solve the exercise in _JS Tutor_, copy your solution into the correct function of ```variables.js```
+    1. refresh the browser and it should be green! (if not, check the console to help find your mistakes
+
+
+__Weekly Project__
+1. Open ```javascript-1/week-1-project/``` in VSC
+1. Open ```javascript-1/week-1-project/index.html``` in your browser
+1. Read up on [three layer handlers](https://github.com/janke-learning/three-layer-handers)
+1. Can you spot the three layers in the weekly project?
+1. Can you find the lines of code you need to modify?
+
+
+[TOP](#agenda)
+
+
+
 
