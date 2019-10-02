@@ -20,8 +20,6 @@ So have some patience and study hard! Dig in now, and keep at it every day.  The
 
 ## Learning Objectives
 
-
-__Week 1__
 * Fundamental JS syntax & language features
 * js script life cycle
 * Using online code study & visualization tools 
