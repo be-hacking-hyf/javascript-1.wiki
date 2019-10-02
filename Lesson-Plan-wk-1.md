@@ -6,7 +6,7 @@ In class you'll get a first taste of JS, but the main objectives will be underst
 ### Agenda:
 - [Review Time](#review-time)
 - [GitHub Practice](#github-practice)
-- [Why JavaScript?](#why-javascript-)
+- [Why JavaScript?](#why-javascript)
 - [Linting & Styling](#linting-and-styling)
 - [Developer Tools](#developer-tools)
 - [Homework Launch](#Homework-launch)
@@ -34,7 +34,7 @@ Be ready with your questions from last weeks' homework!
 
 ---
 
-## Why JavaScript?
+## Why JavaScript
 
 
 __What's JavaScript, why do you need it?__
