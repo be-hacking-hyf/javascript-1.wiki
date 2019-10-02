@@ -1,23 +1,18 @@
 ### JS
-* planning program data over time
-* tracing & refactoring conditionals
-* tracing & refactoring loops
-* variables by reference vs. value 
-* array & object basics
-* objects: dots vs. brackets
-* master functions:
+* master function tracing:
     * declaring vs. calling
     * arguments & parameters
     * return values
-
-
-### Git & GitHub
-* at ease with Fork / Pull Request workflow on GitHub
-* begin to understand branching and merging
+* predicting explicit coercion behavior
+* predicting truthiness operator results
+* correctly compare and swap values with arrays & objects
 
 
 ### projecting
-* incremental development
-* making and hacking
-* program structure
-* javascript & html relationship
+* further separating User Interface from Core Logic
+* testing core logic in isolation
+* using the devtools to simulate different devices (responsive design)
+
+### Git & GitHub
+* be at ease with Forking / Pull Request workflow on GitHub
+* begin to use branching and merging to complete your projects
