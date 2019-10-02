@@ -1,15 +1,14 @@
 
 ### JS
-* primitive types & values
-* primitive operators 
-* first intro to coercion
-* continue mastering functions
-* continue mastering loops & conditionals
+* predict block scope behavior
+* tracing & refactoring loops
+* iterate over arrays, strings & objects
+* objects: dots vs. brackets
 
 ### Git & GitHub
 * At ease with fork, Pull Request and Merge workflow on GitHub
 
 ### projecting
-* incremental development
-* structuring code
-* connecting event listeners
+* completely separate core logic from UI & Handlers
+* use small pieces to solve larger problems
+* functional concepts: inverses & composition
