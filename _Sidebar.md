@@ -4,6 +4,7 @@ How To HYF
 * [Navigating this Repo](Navigating-this-repo)
 * [Wednesday Check-ins](Wednesday-Check-In)
 * [Homework Submission](Homework-Submission)
+* [Preparing for Class)[Preparing-for-Class)
 
 Week 1
 * [Learning Objectives](Learning-Objectives-wk-1)  
