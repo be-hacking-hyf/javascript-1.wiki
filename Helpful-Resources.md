@@ -195,3 +195,11 @@ __assorted__
 * [tracing & logging](https://github.com/janke-learning/trace-and-log)
 * [intro to events](https://javascript.info/introduction-browser-events)
 
+Here are some links to study code similar to your projects:
+* [three layer handlers](https://github.com/janke-learning/three-layer-handers) (code to study)
+* [array methods](https://github.com/HackYourFutureBelgium/array-methods) (code to study)
+* [equalities coercion](https://janke-learning.org/equalities-coercion/) (code to study)
+* [arithmetic coercion](https://janke-learning.org/arithmetic-coercion/) (code to study)
+
+
+
