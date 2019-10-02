@@ -182,6 +182,13 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 * [arithmetic coercion](https://janke-learning.org/arithmetic-coercion/) (code to study)
 
 
+---
+
+## and some review
+
+[Inspecting the DOM](http://hackyourfuture.be/inspecting-the-dom/)
+
+
 
 
 
