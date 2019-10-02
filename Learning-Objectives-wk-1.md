@@ -1,16 +1,17 @@
-you'll be learning the first workings of JavaScript as a language in isolation (the exercises) experimenting with it in context (the project), and getting serious about GitHub issues & pull requests (assignment submission & feedback).
+This week you'll be learning the first workings of JavaScript as a language in isolation (the exercises)  and experimenting with it in context (the project).
 
 
 
 ### JS
-* stepping through scripts & predicting memory
+* stepping through scripts with JS Tutor
 * familiarity with basic syntax
-* errors
-* variables
-* functions & frames
-* first look at types & operators
+* using the devtools to find errors
+* exchanging values between variables
+* tracing function execution
+* a first look at types & operators
 
 ### projecting
-* practice with stories & steps
-* connecting JS & html
-* organizing code into folders and files
+* understand User Interface vs. Core Logic
+
+
+> As in the last module, homework and projects will be completed and submitted using GitHub.  
