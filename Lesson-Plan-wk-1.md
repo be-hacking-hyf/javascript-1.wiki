@@ -6,7 +6,7 @@ In class you'll get a first taste of JS, but the main objectives will be underst
 ### Agenda:
 - [Review Time](#review-time)
 - [GitHub Practice](#github-practice)
-- [Why JavaScript?](#why-javascript)
+- [Learning JavaScript](#learning-javascript)
 - [Linting & Styling](#linting-and-styling)
 - [Developer Tools](#developer-tools)
 - [Homework Launch](#Homework-launch)
@@ -34,12 +34,24 @@ Be ready with your questions from last weeks' homework!
 
 ---
 
-## Why JavaScript
+## Learning JavaScript
 
 
 __What's JavaScript, why do you need it?__
 * [js.info explains](https://javascript.info/intro)
+* [MDN explains](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
 * [or do you?](https://www.wired.com/2015/11/i-turned-off-javascript-for-a-whole-week-and-it-was-glorious/)
+
+
+__effective studying__
+* [python tutor](http://www.pythontutor.com/javascript.html#)
+* [js notional machine](https://github.com/janke-learning/js-notional-machine)
+* [parsons problems](https://janke-learning.org/parsonizer/)
+
+__a first taste__
+* (have your inspector open to run the examples!)
+* Split into small groups and take a first look through [JS fundamentals](https://github.com/HackYourFuture-CPH/JavaScript/tree/master/fundamentals)
+* [group review in class](https://github.com/HackYourFuture-CPH/JavaScript/blob/master/fundamentals/exercises.md)
 
 [TOP](#agenda)
 
