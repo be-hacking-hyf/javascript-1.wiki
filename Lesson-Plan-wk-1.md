@@ -27,6 +27,7 @@ Be ready with your questions from last weeks' homework!
 
 * Do some [Pull Requesting](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Pull-Requesting)
 * And some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
+* Clone and study [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
 * Then try [Collaborating with Branches](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-with-Branches-(basic,-GitHub))
 
 
