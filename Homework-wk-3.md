@@ -1,18 +1,27 @@
 
-> SLACK!  Many of you have been asking us very good questions over slack, and many of you are asking the same questions!  This week ask all of your questions in your class's channel and tag us.  If you don't we won't know to answer
+1. __Wednesday Check-In__: 
+    * Don't forget to share your progress in your class wiki!
+1. __Weekly Project__:
+    * Complete and submit your [week 3 project](https://github.com/be-hacking-hyf/javascript-1/tree/master/homework/week-3-project)
+1. __Module Exercises__:
+    * Recommended Progress: Finish the rest of the exercises
+2. __Suggested Study__:
+    * Keep practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
+    * Put in a couple hours trying to replicate the branching pattern from [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
+        * Using GitKraken is fine, there's no need to rush into terminal!
+    * Begin practicing Command Line (you'll study this in depth later on, but a little prep never hurts!)
+        * Complete through ```15 Moving files``` in the interactive [smith-unna command line bootcamp](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
+        * Can you build a perfect copy of [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) on smith-unna?
+        * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to practice moving around in the terminal
 
-### JavaScript
-* [JS 1, week 3 homework](https://github.com/be-hacking-hyf/javascript-1-homework/week-3) - follow the link to see assignment priorities
-
-### Project
-* :seedling: [cross-module project, week 2](https://github.com/be-hacking-hyf/javascript-1-cross-module/week-2)
-* :dash: [cross-module project, week 3](https://github.com/be-hacking-hyf/javascript-1-cross-module/week-3)
-* :fire: [three-layer handlers](https://github.com/janke-learning/three-layer-handers)
 
 
-### Git/Hub
-* :seedling: update your bio in the [class-5 repo](https://github.com/HackYourFutureBEHomework/class-5/tree/master/bios)
-* learn git branching:
-    * :dash: [introduction](push/pull)](https://learngitbranching.js.org/) 
-    * :dash: [remotes](push/pull)](https://learngitbranching.js.org/) 
+
+
+---
+
+## Hand in Homework:
+
+When you've finished the project and your bio, let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
+
 
