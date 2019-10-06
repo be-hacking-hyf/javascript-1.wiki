@@ -14,6 +14,11 @@
         * Complete through ```15 Moving files``` in the interactive [smith-unna command line bootcamp](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
         * Can you build a perfect copy of [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) on smith-unna?
         * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to practice moving around in the terminal
+    * Begin transitioning from GitKraken to git in the terminal:
+        * [git-it](https://github.com/jlord/git-it-electron/) - a downloadable tutorial on how to use git & github from terminal
+        * [ungit](https://github.com/FredrikNoren/ungit) - a helpful visual user interface for using git from the terminal
+        * [ohmyz.sh](https://ohmyz.sh/) - configures your terminal to be very helpful indeed
+
 
 
 
