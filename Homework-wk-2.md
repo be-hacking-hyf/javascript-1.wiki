@@ -1,31 +1,28 @@
 
+1. __Wednesday Check-In__: 
+    * Don't forget to share your progress in your class wiki!
+1. __Weekly Project__:
+    * Complete and submit your [week 2 project](https://github.com/be-hacking-hyf/javascript-1/tree/master/homework/week-2-project)
+1. __Module Exercises__:
+    * Recommended Progress: Complete up through [arrays vs. objects](https://github.com/be-hacking-hyf/javascript-1/blob/master/module-exercises/index.html) and fix 1/3 of the errors in _errors-and-lifecycle.js_
+    * the suggested order to study the exercises is how they are required in the index.html
+2. __Suggested Study__:
+    * Keep practicing (and moving forward with!) [LearnGitBranching](https://learngitbranching.js.org/) 
+    * Put in a couple hours trying to replicate the branching pattern from [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
+        * Using GitKraken is fine, there's no need to rush into terminal!
+    * Begin practicing Command Line (you'll study this in depth later on, but a little prep never hurts!)
+        * Complete through ```15 Moving files``` in the interactive [smith-unna command line bootcamp](http://rik.smith-unna.com/command_line_bootcamp/?id=o220tgni8i)
+        * Can you build a perfect copy of [this folder structure](https://github.com/HackYourFutureBelgium/replicate-this-from-command-line) on smith-unna?
+        * For a little break try playing [Terminus](http://web.mit.edu/mprat/Public/web/Terminus/Web/main.html), it's an online game to practice moving around in the terminal
 
-> SLACK!  Many of you have been asking us very good questions over slack, and many of you are asking the same questions!  This week ask all of your questions in your class's channel and tag us.  If you don't we won't know to answer
-
-### Study Time!
-* :seedling: share __at least 1__ helpful resource in the "Shared Notes" section of the class wiki.
 
 
-### JavaScript
-
-Do not only write quick solutions to the exercises to pass them. **We want you to understand more than we want you to pass a lot of exercises**.
-If you don't finish everything but have understood what you finished, that's just ok.  Just be sure to let us know in your homework PR!
-
-Really understanding the code means you could do the same work that pythontutor does but drawing yourself on a paper. To help you get there, there are all the great tools listed in the main README for this module. 
-
-* [JS 1, week 2 homework](https://github.com/be-hacking-hyf/javascript-1-homework/tree/master/week-2) - follow the link to see assignment priorities
 
 
-### Project
+---
 
-The main goal with the project is to make it work!  The homework is for you to understand, this project is for you to hack.
+## Hand in Homework:
 
-* :dash: [cross-module project, week 1](https://github.com/be-hacking-hyf/javascript-1-cross-module/tree/master/week-1)
-* :dash: [cross-module project, week 2](https://github.com/be-hacking-hyf/javascript-1-cross-module/tree/master/week-2)
-  
+When you've finished the project and your bio, let us know on your class' homework sign-off sheet (there's a link to it in your class' wiki).
 
-### Git/Hub
-* :seedling: send a pull-request to [class-5 repo](https://github.com/HackYourFutureBEHomework/class-5/tree/master/bios) containing a short bio.
-* :dash: [learn git branching: intro sequence](https://learngitbranching.js.org/) 
-* :dash: [learn git branching: remotes (push/pull)](https://learngitbranching.js.org/) 
 
