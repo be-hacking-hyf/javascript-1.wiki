@@ -83,6 +83,8 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 * [boolean operators](https://github.com/janke-learning/truthiness/blob/master/operators-of-truthiness.md)
 * [truthiness statements](https://github.com/janke-learning/truthiness/blob/master/statements-of-truthiness.md)
 
+### operators
+* order of operations & coercion: [equalities](https://janke-learning.org/equalities-coercion/), [arithmetic](https://janke-learning.org/arithmetic-coercion/)
 
 
 ### comparisons
@@ -98,6 +100,7 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 * arrays: [getting started](https://javascript.info/array)
 * arrays: [pop/push, shift/unshift](https://javascript.info/array#methods-pop-push-shift-unshift)
 * arrays: [native methods](https://javascript.info/array-methods)
+* arrays: [mutating vs. non-mutating methods](https://github.com/HackYourFutureBelgium/array-methods)
 * objects: [getting started](https://javascript.info/object)
 * objects: [literals & properties](https://javascript.info/object#literals-and-properties)
 * objects: [dots vs. brackets](https://github.com/janke-learning/dots-vs-brackets)
