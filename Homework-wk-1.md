@@ -32,16 +32,11 @@ When you've finished the project and your bio, let us know on your class' homewo
 
 ---
 
+## Homework Policy 
 
-thoughts on this new homework policy?  it would go at the bottom of each week’s homework page
-
-[11:09 AM](https://hackyourfuturebe.slack.com/archives/DHN12GUEP/p1570439367001600)
-
-## Homework Policy1. 
-
-Missing  _3_  homework submissions is grounds for leaving Hack Your Future.  Should this happen we will have a 1-1 meeting with you to determine the best course of action.   (not turning on GitHub Pages counts as a missed submission!)
+1. Missing  _3_  homework submissions is grounds for leaving Hack Your Future.  Should this happen we will have a 1-1 meeting with you to determine the best course of action.   (not turning on GitHub Pages counts as a missed submission!)
 1. Submitting  _2_  incomplete homework assignments is a sign that you need more support or accommodation from us.  Should this happen we will schedule a 1-1 meeting with you to understand your situation and how we can best help you.  
-2. Cheating  _1_  time is grounds for leaving Hack Your Future. if we find out you are doing this we will have a 1-1 meeting and it will probably be the end of your time with us.
+1. Cheating  _1_  time is grounds for leaving Hack Your Future. if we find out you are doing this we will have a 1-1 meeting and it will probably be the end of your time with us.
 
 What does this all mean?  It means:  
 * Submit your homework even if it isn’t complete.  We can’t help you if we don’t know what you’re struggling with!  
