@@ -30,7 +30,7 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 * JS Study Tools: [JS Tutor](http://www.pythontutor.com/live.html#mode=edit), [parsonizer](https://janke-learning.org/parsonizer/) & [the devtools](https://developer.mozilla.org/en-US/docs/Tools) 
 * [__Philip Guo video series__](https://www.youtube.com/watch?v=VZfNZGekVms&list=PLzV58Zm8FuBJFfQN5il3ujx6FDAY8Ds3u) - _highly_ recommended, based on JS Tutor
 * [MDN](https://developer.mozilla.org/en-US/docs/Learn/Getting_started_with_the_web/JavaScript_basics) - where you go to dig deeper
-* [FreeCodeCamp](https://www.freecodecamp.org) & [video series](https://medium.freecodecamp.org/my-giant-javascript-basics-course-is-now-live-on-youtube-and-its-100-free-9020a21bbc27) - for lots of structured practice
+* [FreeCodeCamp](https://www.freecodecamp.org), [JavaScript in 3 Hours](https://www.youtube.com/watch?v=PkZNo7MFNFg) & [video series](https://medium.freecodecamp.org/my-giant-javascript-basics-course-is-now-live-on-youtube-and-its-100-free-9020a21bbc27) - for lots of structured practice
 
 ### writing stylish code:
 * [air bnb style guide](https://github.com/airbnb/javascript)
