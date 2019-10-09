@@ -24,6 +24,7 @@ Below are some recommended resources for learning JavaScript.  Take a look at ea
 ### What is JS?
 * ["Intro" from __JavaScript.info__](https://javascript.info/intro)
 * ["What is JS" from __MDN__](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/First_steps/What_is_JavaScript)
+* [5 computer language fundamentals](https://blog.upperlinecode.com/computer-language-fundamentals-five-core-concepts-1aa43e929f40)
 
 ### Your Go-To JS resources:
 * [Javascript.info](https://javascript.info) - the best reference for good & quick explanations
