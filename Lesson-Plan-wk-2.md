@@ -1,8 +1,6 @@
 
 ### review
-* look over these again: 
-    * [JS fundamentals](https://github.com/HackYourFuture-CPH/JavaScript/tree/master/fundamentals)
-    * [group quiz in class](https://github.com/HackYourFuture-CPH/JavaScript/blob/master/fundamentals/exercises.md)
+* look over these again: https://javascript.info/first-steps
 * [slido](https://www.sli.do) for choosing what to review - code: ```#7492```
 
 ### Git & GitHub
