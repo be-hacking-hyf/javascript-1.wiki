@@ -2,7 +2,7 @@
 1. __Wednesday Check-In__: 
     * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
-    * Complete and submit your [week 2 project](https://github.com/be-hacking-hyf/javascript-1/tree/master/homework/week-2-project)
+    * Complete and submit your [week 2 project](https://github.com/be-hacking-hyf/javascript-1/tree/master/week-2-project)
 1. __Module Exercises__:
     * Recommended Progress: Complete up through [arrays vs. objects](https://github.com/be-hacking-hyf/javascript-1/blob/master/module-exercises/index.html) and fix 1/3 of the errors in _errors-and-lifecycle.js_
     * the suggested order to study the exercises is how they are required in the index.html
