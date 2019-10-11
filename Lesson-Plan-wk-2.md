@@ -53,7 +53,8 @@ __Module Exercises__
 
 __Week 2 Project__
 1. Review [three layer handlers](https://github.com/janke-learning/three-layer-handers)
-1. Complete on ```constantize``` in small groups
+1. Read through the [development table](https://github.com/be-hacking-hyf/javascript-1/blob/master/week-2-project) for the week 2 project as a class to help understand how incremental development can be applied to the weekly project
+1. Make it as far as you can on the ```constantize``` user story in small groups
 
 
 [TOP](#agenda)
