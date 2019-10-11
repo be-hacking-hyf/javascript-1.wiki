@@ -2,7 +2,7 @@
 1. __Wednesday Check-In__: 
     * Don't forget to share your progress in your class wiki!
 1. __Weekly Project__:
-    * Complete and submit your [week 3 project](https://github.com/be-hacking-hyf/javascript-1/tree/master/homework/week-3-project)
+    * Complete and submit your [week 3 project](https://github.com/be-hacking-hyf/javascript-1/tree/master/week-3-project)
 1. __Module Exercises__:
     * Recommended Progress: Finish the rest of the exercises
 2. __Suggested Study__:
