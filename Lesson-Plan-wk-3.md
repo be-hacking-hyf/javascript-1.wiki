@@ -1,33 +1,62 @@
 
-### review
-* look over these one more time: 
-    * [JS fundamentals](https://github.com/HackYourFuture-CPH/JavaScript/tree/master/fundamentals)
-    * [group quiz in class](https://github.com/HackYourFuture-CPH/JavaScript/blob/master/fundamentals/exercises.md)
-* [slido](https://www.sli.do) for choosing what to review - code: ```#7492```
-* this week's homework are much lighter, if you made it this far you can make it to JS 2!
 
 
-### projecting
-* review last week's project
-* inspecting in devtools: [boolean by example](https://janke-learning.org/boolean-by-example/)
+### Agenda:
+- [Review Time](#review-time)
+- [GitHub Practice](#github-practice)
+- [Peer Review](#peer-review)
+- [Homework Launch](#Homework-launch)
 
-### JS
-* (pull for homework updates)
-* primitive data types
-    * primitive types: [javscript.info](https://javascript.info/types), [type detector](https://github.com/janke-learning/primitive-types#the-types)
-    * strict comparisons: [type & value](https://github.com/janke-learning/primitive-types#types-and-values), [=== & !==](https://github.com/janke-learning/primitive-types/blob/master/strict-comparisons.md)
-    * gotcha's: [NaN](https://github.com/janke-learning/primitive-types/blob/master/nan.md), [null vs. undefined](https://github.com/janke-learning/primitive-types/blob/master/null-vs-undefined.md)
-* converting types
-    * [truthiness](https://github.com/janke-learning/truthiness)
-    * [js.info: type conversions](https://javascript.info/type-conversions)
-    * [jl: explicit coercions](https://github.com/janke-learning/primitive-types/blob/master/explicit-coercion.md)
-* operators
-    * [there are a lot](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Expressions_and_Operators)
-    * [js.info: operators](https://javascript.info/operators)
-    * Boolean operators: [javascript.info](https://javascript.info/logical-operators), [janke](https://github.com/janke-learning/truthiness/blob/master/operators-of-truthiness.md)
-* [implicit coercion](https://github.com/janke-learning/implicit-coercion)
-    * [the plus operator](https://github.com/janke-learning/implicit-coercion/blob/master/study-the-plus-operator.md)
-    * [equalities table](https://janke-learning.org/equalities-coercion/)
-    * [arithmetic operators table](https://janke-learning.org/arithmetic-coercion/)
-* [test cases](https://github.com/janke-learning/test-cases)
-* [operator precedence](https://github.com/janke-learning/operator-precedence)
+---
+
+## Review Time
+
+Be ready with your questions from last weeks' homework and project!
+
+[TOP](#agenda)
+
+---
+
+## GitHub Practice
+
+* Do some [Basic Collaboration](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-on-one-Repo-%28basic%29)
+* Study [Built with Branches](https://github.com/HackYourFutureBelgium/built-with-branches)
+* Then try a little [Collaborating with Branches](https://github.com/HackYourFutureBelgium/git-github-practice/wiki/Collaborating-with-Branches-(basic,-GitHub))
+
+
+[TOP](#agenda)
+
+---
+
+## Peer Review
+
+Split into small groups and do some reviewing/studying of last week's homework:
+* What was most challenging?
+* What was most rewarding?
+* What were you not able to finish?
+* What will you focus on next week?
+
+Also take turns explaining what you understand about JavaScript to each other.  You can use your exercises as a guide, or the [JavaScript Fundamentals](https://javascript.info/first-steps) page from javascript.info.
+
+Be sure to ask your coaches for help if you need it!
+
+[TOP](#agenda)
+
+---
+
+## Homework Launch
+
+
+__Module Exercises__
+1. Start the ```loops``` exercises together to get an idea of what _refactoring_ means.
+
+
+__Week 2 Project__
+1. Read through the [development table](https://github.com/be-hacking-hyf/javascript-1/blob/master/week-2-project) for the week 3 project as a class to begin understanding _encoding_ and _problem decomposition_
+1. Break into small groups and get started!
+
+
+[TOP](#agenda)
+
+
+
